@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Card - Atul Sharma</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.4.0/dist/tailwind.min.css" rel="stylesheet" />
+</head>
+<body class="bg-slate-100 flex items-center justify-center min-h-screen p-4">
+
+  <article class="max-w-md bg-white rounded-2xl shadow-xl overflow-hidden ring-1 ring-slate-200">
+
+    <!-- Header image -->
+    <div class="relative h-44 overflow-hidden">
+      <img
+        src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=1200&q=80"
+        alt="Space Shooter Game"
+        class="w-full h-full object-cover brightness-90"
+      />
+
+      <!-- Name badge -->
+      <div class="absolute left-4 bottom-3 bg-white/90 px-4 py-2 rounded-xl shadow-md ring-1 ring-slate-100">
+        <h3 class="text-base font-bold text-slate-900">Atul Sharma</h3>
+        <p class="text-xs text-slate-600">Game Developer</p>
+      </div>
+    </div>
+
+    <!-- Body content -->
+    <div class="p-5">
+      <p class="text-sm text-slate-700 mb-3 leading-relaxed">
+        Developed a <strong>2.5D space shooter game</strong> where players defend their spaceship against waves of alien invaders.
+        Implemented core gameplay mechanics including player movement, shooting, enemy AI, power-ups & scoring system.
+        Designed and integrated 3D assets and animations to enhance visual appeal, and applied physics & collision detection
+        for realistic interactions. Collaborated in a small team using Git to ensure timely feature delivery.
+      </p>
+
+      <h4 class="text-sm font-semibold text-slate-900 mb-2">Key Achievements</h4>
+      <ul class="list-disc pl-5 text-sm text-slate-700 space-y-1 mb-4">
+        <li>Implemented smooth enemy pathfinding & attack patterns using C# scripts.</li>
+        <li>Developed a dynamic difficulty system that adapts enemy behavior based on player performance.</li>
+        <li>Optimized performance to maintain <strong>60 FPS</strong> across multiple devices.</li>
+        <li>Created engaging UI including health bars, score display & pause/resume feature.</li>
+      </ul>
+
+      <!-- Skills Tags -->
+      <div class="flex flex-wrap gap-2 mb-4">
+        <span class="text-xs px-2 py-1 bg-slate-100 rounded-md">Unity</span>
+        <span class="text-xs px-2 py-1 bg-slate-100 rounded-md">C#</span>
+        <span class="text-xs px-2 py-1 bg-slate-100 rounded-md">Game Physics</span>
+        <span class="text-xs px-2 py-1 bg-slate-100 rounded-md">Enemy AI</span>
+        <span class="text-xs px-2 py-1 bg-slate-100 rounded-md">Pathfinding</span>
+      </div>
+
+      <!-- Links -->
+      <div class="flex items-center gap-3">
+        <a href="https://www.linkedin.com/in/atul-sharma-54b3a921b" target="_blank" class="inline-flex items-center text-sm font-medium px-3 py-1 rounded-lg border border-slate-200">
+          LinkedIn
+        </a>
+
+        <a href="https://github.com/243Atul" target="_blank" class="inline-flex items-center text-sm font-medium px-3 py-1 rounded-lg border border-slate-200">
+          GitHub
+        </a>
+
+        <a href="https://github.com/243Atul" target="_blank" class="ml-auto inline-flex items-center text-xs font-semibold px-3 py-2 rounded-xl bg-slate-900 text-white shadow-sm">
+          View Project
+        </a>
+      </div>
+    </div>
+  </article>
+
+</body>
+</html>
